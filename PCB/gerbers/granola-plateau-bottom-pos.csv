@@ -1,0 +1,56 @@
+Designator,Val,Package,Mid X,Mid Y,Rotation,Layer
+"C1","100n","C_0402_1005Metric",133.575000,-36.475000,0.000000,bottom
+"C2","10u","C_0402_1005Metric",117.575000,-32.875000,180.000000,bottom
+"C3","27p","C_0402_1005Metric",128.700000,-58.700000,-90.000000,bottom
+"C4","27p","C_0402_1005Metric",123.775000,-55.775000,180.000000,bottom
+"C5","10u","C_0402_1005Metric",110.675000,-40.575000,180.000000,bottom
+"C6","10u","C_0402_1005Metric",110.675000,-41.675000,180.000000,bottom
+"C7","100n","C_0402_1005Metric",117.175000,-42.175000,90.000000,bottom
+"C8","100n","C_0402_1005Metric",118.275000,-42.175000,90.000000,bottom
+"C9","1u","C_0402_1005Metric",121.075000,-42.175000,90.000000,bottom
+"C10","100n","C_0402_1005Metric",131.775000,-44.895000,-90.000000,bottom
+"C11","1u","C_0402_1005Metric",119.875000,-42.175000,90.000000,bottom
+"C12","100n","C_0402_1005Metric",132.875000,-44.875000,-90.000000,bottom
+"C13","100n","C_0402_1005Metric",133.975000,-44.875000,-90.000000,bottom
+"C14","100n","C_0402_1005Metric",135.075000,-44.875000,-90.000000,bottom
+"C15","100n","C_0402_1005Metric",136.175000,-44.875000,-90.000000,bottom
+"C16","100n","C_0402_1005Metric",137.275000,-44.875000,-90.000000,bottom
+"C17","100n","C_0402_1005Metric",138.375000,-44.875000,-90.000000,bottom
+"D1","Schottky Diode","D_SOD-123",127.875000,-35.475000,0.000000,bottom
+"D2","Schottky Diode","D_SOD-123",110.675000,-37.275000,90.000000,bottom
+"J1","USB_C_Receptacle","Shou Han USBC 24P C456013",143.400000,-28.157500,180.000000,bottom
+"R1","1k","R_0402_1005Metric",136.065000,-37.675000,0.000000,bottom
+"R2","5.1k","R_0402_1005Metric",142.900000,-28.600000,0.000000,bottom
+"R3","5.1k","R_0402_1005Metric",145.700000,-28.600000,180.000000,bottom
+"R4","5.6k","R_0603_1608Metric",117.075000,-31.475000,180.000000,bottom
+"R5","10k","R_0603_1608Metric",117.075000,-29.875000,0.000000,bottom
+"R6","1k","R_0402_1005Metric",123.775000,-54.675000,0.000000,bottom
+"R7","27","R_0603_1608Metric",124.075000,-41.575000,-90.000000,bottom
+"R8","27","R_0603_1608Metric",122.475000,-41.575000,-90.000000,bottom
+"SW1","TS-1187A-B-A-B","SW_Push_1P1T_XKB_TS-1187A",160.000000,-22.000000,180.000000,bottom
+"SW2","MX_Switch","SW_Hotswap_Kailh_Choc_V1V2_1.00u_24mm_reversible",32.000000,-64.000000,180.000000,bottom
+"SW3","MX_Switch","SW_Hotswap_Kailh_Choc_V1V2_1.00u_24mm_reversible",59.000000,-56.000000,180.000000,bottom
+"SW4","MX_Switch","SW_Hotswap_Kailh_Choc_V1V2_1.00u_24mm_reversible",86.000000,-60.000000,180.000000,bottom
+"SW5","MX_Switch","SW_Hotswap_Kailh_Choc_V1V2_1.00u_24mm_reversible",91.000000,-33.000000,180.000000,bottom
+"SW6","MX_Switch","SW_Hotswap_Kailh_Choc_V1V2_1.00u_24mm_reversible",110.000000,-77.000000,180.000000,bottom
+"SW7","MX_Switch","SW_Hotswap_Kailh_Choc_V1V2_1.00u_24mm_reversible",110.000000,-130.000000,180.000000,bottom
+"SW8","MX_Switch","SW_Hotswap_Kailh_Choc_V1V2_1.00u_24mm_reversible",128.000000,-151.000000,180.000000,bottom
+"SW9","MX_Switch","SW_Hotswap_Kailh_Choc_V1V2_1.00u_24mm_reversible",143.900000,-63.000000,180.000000,bottom
+"SW10","MX_Switch","SW_Hotswap_Kailh_Choc_V1V2_1.00u_24mm_reversible",147.000000,-125.000000,180.000000,bottom
+"SW11","MX_Switch","SW_Hotswap_Kailh_Choc_V1V2_1.00u_24mm_reversible",156.000000,-151.000000,180.000000,bottom
+"SW12","MX_Switch","SW_Hotswap_Kailh_Choc_V1V2_1.00u_24mm_reversible",165.000000,-103.000000,180.000000,bottom
+"SW13","MX_Switch","SW_Hotswap_Kailh_Choc_V1V2_1.00u_24mm_reversible",174.000000,-130.000000,180.000000,bottom
+"SW14","MX_Switch","SW_Hotswap_Kailh_Choc_V1V2_1.00u_24mm_reversible",175.000000,-43.000000,180.000000,bottom
+"SW15","MX_Switch","SW_Hotswap_Kailh_Choc_V1V2_1.00u_24mm_reversible",175.000000,-70.000000,180.000000,bottom
+"SW16","MX_Switch","SW_Hotswap_Kailh_Choc_V1V2_1.00u_24mm_reversible",192.000000,-108.000000,180.000000,bottom
+"SW17","MX_Switch","SW_Hotswap_Kailh_Choc_V1V2_1.00u_24mm_reversible",202.000000,-33.000000,180.000000,bottom
+"SW18","MX_Switch","SW_Hotswap_Kailh_Choc_V1V2_1.00u_24mm_reversible",202.000000,-59.850000,180.000000,bottom
+"SW19","MX_Switch","SW_Hotswap_Kailh_Choc_V1V2_1.00u_24mm_reversible",229.000000,-33.000000,180.000000,bottom
+"SW20","MX_Switch","SW_Hotswap_Kailh_Choc_V1V2_1.00u_24mm_reversible",229.000000,-60.000000,180.000000,bottom
+"SW21","MX_Switch","SW_Hotswap_Kailh_Choc_V1V2_1.00u_24mm_reversible",256.000000,-41.000000,180.000000,bottom
+"SW22","MX_Switch","SW_Hotswap_Kailh_Choc_V1V2_1.00u_24mm_reversible",256.000000,-68.000000,180.000000,bottom
+"U1","W25Q128JVS","SOIC-8_5.23x5.23mm_P1.27mm",130.175000,-40.175000,180.000000,bottom
+"U2","USBLC6-2SC6","SOT-23-6",123.175000,-36.475000,-90.000000,bottom
+"U3","AMS1117-3.3_SOT223","SOT-223-3_TabPin2",116.825000,-37.275000,180.000000,bottom
+"U4","RP2040","RP2040-QFN-56",124.776548,-47.900000,180.000000,bottom
+"Y1","ABLS-12.000MHZ-B4-T","Crystal_SMD_3225-4Pin_3.2x2.5mm",127.075000,-55.875000,180.000000,bottom
