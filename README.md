@@ -16,9 +16,9 @@ The .step file for the case is optimized for FDM 3D printers. I recommend PLA wi
 
 The keycap files are also included, for use with Kailh Choc V2 stems (MX style). You may need to adjust the x-y hole and contour compensation values in your slicer for proper fitment.
 
-You will need to source your own key switches. The Summit uses Kailh low-profile Choc keyboard switches.
+You will need to source your own key switches. The Plateau uses Kailh low-profile Choc keyboard switches.
 
 Once you have the case, switches and keycaps, you simply slide the PCB into the top of the case and then attach the switches and keycaps to assemble. Then plug the controller into your PC and upload the firmware.
 
 ## Firmware
-The Summit is designed to use <a rel="Haybox firmware" href="https://github.com/JonnyHaystack/HayBox">Haybox firmware</a>.
+The Plateau is designed to use <a rel="Haybox firmware" href="https://github.com/JonnyHaystack/HayBox">Haybox firmware</a>.
