@@ -12,13 +12,11 @@ The Plateau is licensed under a <a rel="license" href="http://creativecommons.or
 ## How to build
 To build your own Plateau, import the PCB designs and bill of materials using KiCAD. I provided a list of parts that use JLCPCB's part assembly services, since that is the company I use to manufacture the PCB. You can use these files as a starting point for building your own PCB.
 
-The .step file for the case is optimized for FDM 3D printers. I recommend PLA with at least 15% infill but you can use any material you wish. The case has designed break-away supports that you will remove after printing. It should already be aligned in the correct orientation.
+The .step file for the case is optimized for FDM 3D printers. I recommend PLA with at least 15% infill but you can use any material you wish. It should already be aligned in the correct orientation.
 
 The keycap files are also included, for use with Kailh Choc V2 stems (MX style). You may need to adjust the x-y hole and contour compensation values in your slicer for proper fitment.
 
 You will need to source your own key switches. The Plateau uses Kailh low-profile Choc keyboard switches.
-
-Once you have the case, switches and keycaps, you simply slide the PCB into the top of the case and then attach the switches and keycaps to assemble. Then plug the controller into your PC and upload the firmware.
 
 ## Firmware
 The Plateau is designed to use <a rel="Haybox firmware" href="https://github.com/JonnyHaystack/HayBox">Haybox firmware</a>.
